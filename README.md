@@ -44,5 +44,5 @@ Either by
 
 &#x20;    or
 
-gui.exe which can be found dist found
+gui.exe which can be found 
 
